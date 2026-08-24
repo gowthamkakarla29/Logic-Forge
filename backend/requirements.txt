@@ -1,0 +1,7 @@
+# Phase 3 — Boolean engine + circuit engine + FastAPI layer
+sympy>=1.12
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pytest>=7.4
+httpx>=0.27
